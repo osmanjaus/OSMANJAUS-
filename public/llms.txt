@@ -1,0 +1,14 @@
+# Osmanjaus
+
+> Osmanjaus is an independent literary publication (NewsMediaOrganization) founded and edited by Usman Jabbar. It publishes stories, poetry, journal entries and articles on love, life, healing and writing. Every piece is bylined "Osmanjaus". Contact: osmanjaus@gmail.com
+
+## Sections
+- [Stories](/stories): short fiction about love, solitude and hope
+- [Poetry](/poetry): love poems, poems for dreamers, quiet verses
+- [Journal](/journal): reflections from the writing desk
+- [Articles](/articles): essays and guides on writing craft, healing, mindset and culture
+
+## About
+- [About & masthead](/about)
+- [Editorial standards & corrections](/editorial-standards)
+- [Writer profile](/author/osmanjaus)
