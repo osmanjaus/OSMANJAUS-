@@ -3,10 +3,12 @@ import { createStart, createCsrfMiddleware, createMiddleware } from "@tanstack/r
 import { renderErrorPage } from "./lib/error-page";
 import { attachSupabaseAuth } from "@/integrations/supabase/auth-attacher";
 import { hasSupabaseClientConfig } from "@/lib/supabase-config";
+import { withNoindexHeaderOn404 } from "@/lib/http-robots";
 
 const errorMiddleware = createMiddleware().server(async ({ next }) => {
   try {
-    return await next();
+    const result = await next();
+    return { ...result, response: withNoindexHeaderOn404(result.response) };
   } catch (error) {
     if (error != null && typeof error === "object" && "statusCode" in error) {
       throw error;
