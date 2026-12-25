@@ -11,6 +11,7 @@ import { errorClass, fieldClass, labelClass } from "@/components/dashboard/field
 import { emailSchema } from "@/lib/newsletter.functions";
 import { originFrom, pageHead } from "@/lib/seo";
 import { SITE } from "@/lib/site";
+import { hasSupabaseClientConfig } from "@/lib/supabase-config";
 import { sessionQuery } from "@/lib/writer";
 
 export const Route = createFileRoute("/auth")({
@@ -36,6 +37,23 @@ function AuthPage() {
   useEffect(() => {
     if (session.data) void navigate({ to: "/dashboard", replace: true });
   }, [session.data, navigate]);
+
+  if (!hasSupabaseClientConfig()) {
+    return (
+      <main id="main" className="bg-hero">
+        <div className="container-editorial grid min-h-[70vh] place-items-center py-14 sm:py-20">
+          <div className="w-full max-w-md rounded-3xl border border-border bg-card/95 p-6 text-center shadow-soft sm:p-9">
+            <p className="kicker text-brand">{SITE.name} · Writers</p>
+            <h1 className="mt-3 font-display text-3xl">Writer sign-in is unavailable</h1>
+            <p className="mt-4 text-lg text-muted-foreground">
+              The writer's desk is not connected right now. Please email <a className="link-ink text-brand" href="mailto:osmanjaus@gmail.com">osmanjaus@gmail.com</a> for help.
+            </p>
+            <p className="mt-7"><Link to="/" className="link-ink text-brand">Back to the site</Link></p>
+          </div>
+        </div>
+      </main>
+    );
+  }
 
   const switchMode = (m: Mode) => {
     setMode(m);

@@ -22,6 +22,7 @@ import { themeBootScript } from "@/components/site/ThemeToggle";
 import { Button } from "@/components/ui/button";
 import { Toaster } from "@/components/ui/sonner";
 import { supabase } from "@/integrations/supabase/client";
+import { hasSupabaseClientConfig } from "@/lib/supabase-config";
 import { sessionQuery } from "@/lib/writer";
 
 function NotFoundComponent() {
@@ -133,6 +134,7 @@ function RootComponent() {
 
   // One listener for identity changes: refresh route gates and signed-in data.
   useEffect(() => {
+    if (!hasSupabaseClientConfig()) return;
     const { data } = supabase.auth.onAuthStateChange((event) => {
       if (event !== "SIGNED_IN" && event !== "SIGNED_OUT" && event !== "USER_UPDATED") return;
       void router.invalidate();

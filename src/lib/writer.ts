@@ -2,6 +2,7 @@ import { queryOptions } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
 import type { Database } from "@/integrations/supabase/types";
 import { IMAGE_BUCKET, resolveImageSrc } from "@/content/body";
+import { hasSupabaseClientConfig } from "@/lib/supabase-config";
 import type { PostInput } from "./post-schema";
 
 // Browser-side data access for the writer dashboard. Row-level security in the database
@@ -12,6 +13,7 @@ export type WriterPost = Database["public"]["Tables"]["posts"]["Row"];
 export const sessionQuery = queryOptions({
   queryKey: ["auth", "session"] as const,
   queryFn: async () => {
+    if (!hasSupabaseClientConfig()) return null;
     const { data } = await supabase.auth.getSession();
     const u = data.session?.user;
     return u ? { id: u.id, email: u.email ?? "" } : null;

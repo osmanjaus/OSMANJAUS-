@@ -4,6 +4,7 @@ import { resolve } from "node:path";
 import { rowToPost } from "@/content/posts";
 import { seedPostRows } from "@/content/seed-posts";
 import { fetchPublishedPosts } from "@/lib/posts-db";
+import { hasSupabaseClientConfig } from "@/lib/supabase-config";
 
 afterEach(() => {
   vi.unstubAllEnvs();
@@ -28,5 +29,11 @@ describe("bundled published content", () => {
     vi.stubEnv("SUPABASE_URL", "");
     vi.stubEnv("SUPABASE_PUBLISHABLE_KEY", "");
     await expect(fetchPublishedPosts()).resolves.toHaveLength(16);
+  });
+
+  it("keeps optional browser auth disabled when its public credentials are missing", () => {
+    vi.stubEnv("VITE_SUPABASE_URL", "");
+    vi.stubEnv("VITE_SUPABASE_PUBLISHABLE_KEY", "");
+    expect(hasSupabaseClientConfig()).toBe(false);
   });
 });
