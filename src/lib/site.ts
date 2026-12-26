@@ -7,6 +7,18 @@
  */
 export const SITE_URL = "https://osmanjaus.vercel.app";
 
+/**
+ * Google Search Console ownership token (the content value only, e.g. "abc123XYZ_-...").
+ * Set via the VITE_GOOGLE_SITE_VERIFICATION environment variable in Vercel
+ * (Production + Preview), then redeploy. When set, the root route emits
+ * <meta name="google-site-verification" content="..."> on every page so the
+ * "URL prefix" property for https://osmanjaus.vercel.app can be verified.
+ * Leave empty to emit nothing. Get the token from Search Console:
+ * Add property → URL prefix → https://osmanjaus.vercel.app → HTML tag method.
+ */
+export const GOOGLE_SITE_VERIFICATION =
+  (import.meta.env["VITE_GOOGLE_SITE_VERIFICATION"] as string | undefined)?.trim() ?? "";
+
 export const SITE = {
   name: "Osmanjaus",
   logo: "Osmanjaus",

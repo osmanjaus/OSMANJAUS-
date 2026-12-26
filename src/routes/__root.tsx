@@ -14,7 +14,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { getRequestOrigin } from "@/lib/origin.functions";
-import { SITE, SITE_URL } from "@/lib/site";
+import { GOOGLE_SITE_VERIFICATION, SITE, SITE_URL } from "@/lib/site";
 import { organizationLd, websiteLd } from "@/lib/seo";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
@@ -88,6 +88,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         { property: "og:type", content: "website" },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:site", content: SITE.twitter },
+        // Google Search Console ownership verification (URL-prefix property).
+        // Emitted only when VITE_GOOGLE_SITE_VERIFICATION is set in Vercel.
+        ...(GOOGLE_SITE_VERIFICATION
+          ? [{ name: "google-site-verification", content: GOOGLE_SITE_VERIFICATION }]
+          : []),
       ],
       links: [
         { rel: "stylesheet", href: appCss },
