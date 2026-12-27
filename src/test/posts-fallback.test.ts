@@ -11,13 +11,22 @@ afterEach(() => {
 });
 
 describe("bundled published content", () => {
-  it("contains the 19 published pieces across all four sections", () => {
+  it("contains the 24 published pieces across all four sections", () => {
     const posts = seedPostRows.map(rowToPost).filter((post) => post !== null);
-    expect(posts).toHaveLength(19);
+    expect(posts).toHaveLength(24);
     expect(new Set(posts.map((post) => post.section))).toEqual(new Set(["stories", "poetry", "journal", "articles"]));
     // Poet tribute pages (Elia, Iqbal, Shakir) are text-first and intentionally imageless.
     expect(posts.filter((post) => post.section === "poetry").map((post) => post.slug)).toEqual(
       expect.arrayContaining(["john-elia", "allama-iqbal", "parveen-shakir"]),
+    );
+    expect(posts.filter((post) => post.section === "stories").map((post) => post.slug)).toEqual(
+      expect.arrayContaining([
+        "the-last-lightkeeper",
+        "a-ticket-to-nowhere",
+        "the-garden-after-midnight",
+        "letters-from-the-future",
+        "the-woman-who-counted-stars",
+      ]),
     );
   });
 
@@ -34,7 +43,7 @@ describe("bundled published content", () => {
   it("serves the bundled snapshot when Supabase credentials are missing", async () => {
     vi.stubEnv("SUPABASE_URL", "");
     vi.stubEnv("SUPABASE_PUBLISHABLE_KEY", "");
-    await expect(fetchPublishedPosts()).resolves.toHaveLength(19);
+    await expect(fetchPublishedPosts()).resolves.toHaveLength(24);
   });
 
   it("keeps optional browser auth disabled when its public credentials are missing", () => {

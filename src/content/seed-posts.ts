@@ -409,5 +409,115 @@ export const seedPostRows: PostRow[] = [
     "published_at": "2026-12-27T09:10:00+05:00",
     "updated_at": "2026-12-27T09:10:00+05:00",
     "image_caption": ""
+  },
+  {
+    "slug": "the-last-lightkeeper",
+    "section": "stories",
+    "category": "life",
+    "title": "The Last Lightkeeper",
+    "dek": "One lamp lit by hand, in a harbour gone dark.",
+    "description": "A short story about Sana, the last keeper of a decommissioned lighthouse, who climbs 112 steps in a storm to light a lamp no ship officially needs — and discovers what her light was really for.",
+    "body": "Every evening at six, Sana climbed the one hundred and twelve steps to the lighthouse and lit the lamp that no ship had needed for twenty years.\n\nThe coast guard had decommissioned it when Sana was still in school. The light was automated now, a cold white blink from a metal box. But the keeper's cottage below still belonged to her grandmother, and the old brass key still hung on its nail by the door — heavy, salt-eaten, and warm from the sun.\n\n\"Why do you still go up?\" the fishermen asked.\n\nSana never had a good answer. Only this: someone should keep one light in the world that is lit by hand.\n\nOn the last night of October, a storm took the power from the whole bay. The automated blink died. The harbour went black. And somewhere out in the rain, a small fishing boat with a failed engine was feeling its way home by memory alone.\n\nSana climbed. One hundred and twelve steps, with the wind trying to take her shawl, with rain needling her face, with the brass key banging against her hip like a small, insistent heart. At the top she struck the match three times before the old lamp caught — and then the whole cliff bloomed gold.\n\n> Some lights are not for guiding ships. They are for reminding the shore that someone is still awake.\n\nThe boat found the harbour mouth. Its crew never knew her name. By morning the power was back, the officials had come and gone, and the lighthouse was once again officially unnecessary.\n\nSana made tea in the cottage. She polished the brass key. She looked at her hands, still smelling of kerosene.\n\nShe had been lonely for three years — since the letter, since the silence, since she stopped expecting anyone to climb those steps with her. But loneliness, she understood that night, is only the feeling that your light has no one to guide. It does not mean the light is wasted.\n\nShe lit the lamp again at six. As she always would.",
+    "keywords": [
+      "short story",
+      "lighthouse story",
+      "loneliness",
+      "hope fiction",
+      "Osmanjaus story"
+    ],
+    "image_url": "/article-pictures/the-last-lightkeeper.jpg",
+    "image_alt": "An old lighthouse cottage at dusk with a warm lamp glowing, a woman in a burgundy shawl on the shore",
+    "featured": true,
+    "published_at": "2026-12-27T10:00:00+05:00",
+    "updated_at": "2026-12-27T10:00:00+05:00",
+    "image_caption": ""
+  },
+  {
+    "slug": "a-ticket-to-nowhere",
+    "section": "stories",
+    "category": "hope",
+    "title": "A Ticket to Nowhere",
+    "dek": "Sometimes the bravest journey has no destination.",
+    "description": "A short story about Arham, who accidentally books a one-way train ticket at 2 a.m. and meets an old woman who teaches him the difference between missing a train and catching one.",
+    "body": "The ticket said: Platform 4. Seat 17. Destination: nowhere in particular.\n\nArham had bought it by accident — thumb slipping on a cracked phone screen at 2 a.m., booking the first train out of the city he had just quit, the flat he had just lost, the engagement he had just ended. He woke to a confirmation message and a choice: cancel, or go.\n\nHe went, carrying one suitcase and the particular shame of a man who has run out of plans.\n\nAcross the aisle sat an old woman with a tin of biscuits and eyes that had clearly memorised this route in another century. \"First time running away?\" she asked, without looking up from her knitting.\n\n\"Is it that obvious?\"\n\n\"Only to people who have done it properly.\" She offered the tin. \"Sit. Running is thirsty work.\"\n\nThey talked for four hundred kilometres. She told him about a husband who came home from the war and never once spoke of it, about a garden she kept for fifty years behind a house that was sold around her, about grief that does not shrink but learns good manners. He told her, haltingly at first and then all at once, about the job, the flat, the ring still in his coat pocket.\n\nAt her station she pressed the last biscuit into his hand. \"Listen to me,\" she said. \"You did not miss the train. You caught it. There is a difference, and it matters.\"\n\n> Sometimes the bravest thing a person can do is buy a ticket to nowhere — and stay on long enough to become someone.\n\nArham rode to the end of the line. The city there was small, wet and unfamiliar, and nobody knew his name. He rented a room above a bakery. He got work repairing bicycles. On Sundays he wrote letters he actually sent.\n\nHe never learned the old woman's name. He looks for her on Platform 4 whenever he passes through, tin of biscuits ready. He has not found her yet.\n\nHe keeps the ticket in his coat pocket anyway — where a ring used to be.",
+    "keywords": [
+      "short story",
+      "train story",
+      "new beginnings",
+      "hope fiction",
+      "running away story"
+    ],
+    "image_url": "",
+    "image_alt": "A vintage train compartment at golden hour with a suitcase and an unopened ticket",
+    "featured": false,
+    "published_at": "2026-12-27T10:05:00+05:00",
+    "updated_at": "2026-12-27T10:05:00+05:00",
+    "image_caption": ""
+  },
+  {
+    "slug": "the-garden-after-midnight",
+    "section": "stories",
+    "category": "love",
+    "title": "The Garden After Midnight",
+    "dek": "Some gates open only for the honest.",
+    "description": "A short story about a locked family garden, a key in a biscuit tin, and a grandmother met again at midnight under the jasmine — a tale of grief, forgiveness and knocking.",
+    "body": "The garden behind the old house had been locked for eleven years.\n\nEveryone in the family knew the story: after the quarrel, after the funerals, after the lawyers, the iron gate rusted shut and jasmine took the walls. My grandmother used to say the garden was waiting for someone polite enough to knock.\n\nI was the first one to knock.\n\nI found the key in a biscuit tin in the kitchen drawer, wrapped in a handkerchief that smelled of cardamom. Under it, a note in her sloping hand: *For the one who comes back at night. Gardens open for the honest.*\n\nMidnight is when the city loosens its grip. That is when I went — barefoot on the cold stone path, heart loud in my ears, pushing the gate with both hands until it gave a long, metallic sigh.\n\nThe jasmine had grown wild and shameless. Moonlight poured through the neem tree like something spilled and sacred. And in the far corner, exactly where memory said it would be, stood the swing — and on the swing, impossibly, sat my grandmother, younger than I had ever seen her, feet barely touching the earth.\n\n\"You came,\" she said, as if eleven years were an afternoon.\n\nWe did not waste time on explanations. The dead, I have come to believe, are too polite for theatre. She asked about my mother's hands (arthritic, still crocheting). I asked about hers (pain-free now, she said, and laughed). We talked until the moon slid behind the roof.\n\n> Grief is a locked garden. Love is the key we pretend we have lost.\n\nBefore she faded with the dawn, she touched the jasmine once, gently, like a blessing. \"Tell them the garden is open,\" she said. \"Tell them knocking works.\"\n\nI tell them. Some evenings now, the whole street smells of jasmine, and one by one, the family comes to knock.",
+    "keywords": [
+      "short story",
+      "ghost story",
+      "grandmother",
+      "grief and healing",
+      "magical realism"
+    ],
+    "image_url": "/article-pictures/the-garden-after-midnight.jpg",
+    "image_alt": "A moonlit walled garden with jasmine and an ajar gate spilling warm light",
+    "featured": false,
+    "published_at": "2026-12-27T10:10:00+05:00",
+    "updated_at": "2026-12-27T10:10:00+05:00",
+    "image_caption": ""
+  },
+  {
+    "slug": "letters-from-the-future",
+    "section": "stories",
+    "category": "life",
+    "title": "Letters from the Future",
+    "dek": "Advice from the man you will become.",
+    "description": "A short story about Arslan, who receives letters from his future selves at every turning point of life — and the quiet miracle of learning to read them slowly.",
+    "body": "The first letter arrived on Arslan's twenty-fifth birthday, in an envelope with no stamp, no address, and his own handwriting on the front.\n\nInside, in that same handwriting, a single paragraph:\n\n*You are about to make the decision that ends your engagement and begins your real life. Do not call her tonight. Sleep. Tomorrow, say everything out loud first — to her, not about her. — You, at 52.*\n\nArslan laughed. Then he did not laugh. He sat on his bed until sunrise, holding a letter from a man he had not yet become, warning him about a phone call he had, in fact, been rehearsing all evening.\n\nHe did not make the call. He slept. In the morning he said everything out loud, honestly and without cruelty, and watched a four-year relationship end with respect intact on both sides.\n\nThe second letter came a year later, when he quit the safe job to study restoration — old books, old buildings, old things that deserved a second pair of hands. *The shop on Urdu Bazaar Lane. Take it. You will be poor for two years and free for the rest. — You.*\n\nHe took it. He was poor for two years. He was free.\n\nLetters arrived every few years after that, always at the exact hinge-moments of a life: a flood in the shop, a woman who loved his hands and his silence, a child, a diagnosis, a forgiveness that took a decade to earn. Each one knew too much to be a coincidence and too little to be a god. They were not prophecies. They were perspective — a man at fifty-two, sixty, seventy, reaching back to steady a younger stranger who happened to share his name.\n\n> Advice from your future self is just your present conscience, given time to grow a voice.\n\nThe last letter came on his seventieth birthday. The handwriting shook a little.\n\n*You did well. You wasted less time than most. One thing I never learned until now: the letters were never the miracle. The miracle is that you always chose to read them slowly. Keep doing that. — You, at 85.*\n\nArslan put the kettle on. Outside, his granddaughter was laughing in the lane. He opened his notebook, and for the first time in forty-five years, he wrote a letter back.",
+    "keywords": [
+      "short story",
+      "letters from future",
+      "life lessons",
+      "magical realism",
+      "Osmanjaus story"
+    ],
+    "image_url": "/article-pictures/letters-from-the-future.jpg",
+    "image_alt": "Hands opening a sealed envelope by lamplight on a desk with a fountain pen and old books",
+    "featured": true,
+    "published_at": "2026-12-27T10:15:00+05:00",
+    "updated_at": "2026-12-27T10:15:00+05:00",
+    "image_caption": ""
+  },
+  {
+    "slug": "the-woman-who-counted-stars",
+    "section": "stories",
+    "category": "hope",
+    "title": "The Woman Who Counted Stars",
+    "dek": "Proof that some things are beyond counting.",
+    "description": "A short story about Noor, a night-shift nurse who counts stars on a hospital rooftop to keep grief at bay — and turns her telescope into a small Friday-night sanctuary for the grieving.",
+    "body": "Noor counted stars the way other people counted money — carefully, nightly, and with the stubborn belief that abundance was a form of resistance.\n\nFrom the rooftop of the hospital where she worked nights, the city below was all lit windows and unanswered phones. Above her, indifferent and glorious, the Milky Way poured its river of light across a sky that smog had not yet learned to steal.\n\nHer brother, who had taught her the constellations when they were both small and the power cuts were a nightly festival, had been gone three years. The telescope on the roof was his. The notebook beside it, filled with her cramped handwriting, was her argument with grief.\n\n*October 14. Saw the Pleiades clearly. Thought: he would have known their name in Urdu and three other languages. Missed him so much it felt like weather.*\n\nShe had stopped going up for a while. Grief makes astronomers of us all eventually; it also makes us afraid of our own roofs, our own nights. But one clear evening in November, with a patient finally sleeping peacefully below and the ward quiet around her, she climbed — and stayed until her coffee went cold and her hands stopped shaking.\n\n> We count stars not because the universe is keeping score, but because the heart needs proof that some things are still beyond counting.\n\nThat winter she started a small thing: Friday nights, rooftop, telescope, whoever on the ward staff was grieving something. A nurse who had lost her mother. A ward boy who missed his village. A doctor whose marriage was quietly ending. They drank tea. They learned seven constellations. They said very little, and it helped enormously.\n\nNoor still keeps the notebook. The entries are shorter now, calmer. *December 2. Clear. Pleiades again. Did not cry. Felt him near anyway, like weather from a kinder country.*\n\nThe stars, she has decided, are not far away. They are just very patient — willing to wait above every rooftop, for anyone willing to climb up and look.",
+    "keywords": [
+      "short story",
+      "stars story",
+      "grief healing",
+      "hope fiction",
+      "night nurse story"
+    ],
+    "image_url": "",
+    "image_alt": "A woman in a burgundy coat on a rooftop pointing at the Milky Way beside a telescope",
+    "featured": false,
+    "published_at": "2026-12-27T10:20:00+05:00",
+    "updated_at": "2026-12-27T10:20:00+05:00",
+    "image_caption": ""
   }
 ];
