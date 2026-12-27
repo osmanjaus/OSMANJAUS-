@@ -11,8 +11,17 @@ function isActive(pathname: string, to: string) {
 
 export function Logo({ className = "" }: { className?: string }) {
   return (
-    <Link to="/" aria-label={`${SITE.name} — home`} className={`font-display uppercase tracking-[0.06em] text-chrome-foreground ${className}`}>
-      {SITE.logo}
+    <Link to="/" aria-label={`${SITE.name} — home`} className={`group inline-flex items-center gap-2.5 sm:gap-3 ${className}`}>
+      {/* OJ monogram badge: cream O + gold J on burgundy, gold keyline ring */}
+      <span aria-hidden className="relative grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-xl bg-[#FFF5E9] shadow-sm ring-1 ring-[#C9A24B]/70 transition-transform duration-300 group-hover:scale-105 sm:h-11 sm:w-11">
+        <svg viewBox="0 0 64 64" className="h-full w-full p-1" role="img" aria-label="OJ">
+          <ellipse cx="26" cy="32" rx="11" ry="14" fill="none" stroke="#520B13" strokeWidth="4" />
+          <path d="M 36 18 L 48 18 L 48 42 Q 48 50 40 50 Q 34 50 31.5 46" fill="none" stroke="#C9A24B" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </span>
+      <span className="font-display uppercase leading-none tracking-[0.06em] text-chrome-foreground">
+        Osman<span className="text-[#E8C88A]">jaus</span>
+      </span>
     </Link>
   );
 }
