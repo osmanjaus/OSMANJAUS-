@@ -3,7 +3,7 @@ import type { QueryClient } from "@tanstack/react-query";
 import { getPost, postPath, type Post } from "@/content/posts";
 import { postsQuery } from "./posts-query";
 import { SECTIONS, type SectionKey } from "./site";
-import { abs, articleMeta, breadcrumbLd, newsArticleLd, originFrom, pageHead } from "./seo";
+import { abs, articleMeta, breadcrumbLd, DEFAULT_OG_IMAGE, newsArticleLd, originFrom, pageHead, SECTION_OG_IMAGES } from "./seo";
 
 // Shared loader + head for every /{section}/$slug route, so all posts get identical SEO.
 
@@ -20,21 +20,17 @@ export function postHead(matches: ReadonlyArray<{ loaderData?: unknown }>, post:
     return { meta: [{ title: "Not found | Osmanjaus" }, { name: "robots", content: "noindex" }] };
   }
   const section = SECTIONS[post.section];
-  const img = post.image ? abs(o, post.image.src) : "";
-  const imageMeta = /^https?:\/\//.test(img)
-    ? [
-        { property: "og:image", content: img },
-        { property: "og:image:alt", content: post.image?.alt ?? post.title },
-        { name: "twitter:image", content: img },
-      ]
-    : [];
+  // Every post gets a large share image: its cover, else its section card, else the branded card.
+  const shareImage = post.image?.src ?? SECTION_OG_IMAGES[post.section] ?? DEFAULT_OG_IMAGE;
   return pageHead({
     origin: o,
     path: postPath(post),
     title: post.title,
     description: post.description,
     type: "article",
-    meta: [...articleMeta(post), ...imageMeta],
+    image: shareImage,
+    imageAlt: post.image?.alt ?? post.title,
+    meta: [...articleMeta(post)],
     jsonLd: [
       newsArticleLd(o, post),
       breadcrumbLd(o, [

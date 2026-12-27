@@ -6,7 +6,7 @@ import { PostColumns } from "@/components/site/PostColumns";
 import { SectionHeading } from "@/components/site/SectionHeading";
 import { homeRow } from "@/content/posts";
 import { postsQuery, usePosts } from "@/lib/posts-query";
-import { collectionLd, originFrom, pageHead } from "@/lib/seo";
+import { breadcrumbLd, collectionLd, DEFAULT_OG_IMAGE, originFrom, pageHead } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 
 const TITLE = `${SITE.name} — Stories, Poetry & Articles on Love, Life and Healing`;
@@ -27,7 +27,12 @@ export const Route = createFileRoute("/")({
       path: "/",
       title: TITLE,
       description: DESCRIPTION,
-      jsonLd: [collectionLd(o, "/", TITLE, DESCRIPTION, loaderData?.items ?? [])],
+      image: DEFAULT_OG_IMAGE,
+      imageAlt: `${SITE.name} — ${SITE.tagline}`,
+      jsonLd: [
+        collectionLd(o, "/", TITLE, DESCRIPTION, loaderData?.items ?? []),
+        breadcrumbLd(o, [{ name: "Home", path: "/" }]),
+      ],
     });
   },
   component: Home,

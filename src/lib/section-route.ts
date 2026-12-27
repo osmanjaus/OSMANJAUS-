@@ -2,7 +2,7 @@ import type { QueryClient } from "@tanstack/react-query";
 import { postsBySection, type Post } from "@/content/posts";
 import { postsQuery } from "./posts-query";
 import { SECTIONS, type SectionKey } from "./site";
-import { breadcrumbLd, collectionLd, originFrom, pageHead } from "./seo";
+import { breadcrumbLd, collectionLd, originFrom, pageHead, SECTION_OG_IMAGES } from "./seo";
 
 export type SectionSearch = { category?: string };
 
@@ -40,6 +40,8 @@ export function sectionHead(
     path: s.path,
     title,
     description,
+    image: SECTION_OG_IMAGES[key],
+    imageAlt: `${s.label} — Osmanjaus`,
     jsonLd: [
       collectionLd(o, s.path, title, description, items ?? []),
       breadcrumbLd(o, [{ name: "Home", path: "/" }, { name: s.label, path: s.path }]),

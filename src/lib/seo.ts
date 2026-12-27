@@ -16,6 +16,14 @@ export const fullTitle = (title: string) => (title.includes(SITE.name) ? title :
 
 type Meta = Record<string, string>;
 
+export const DEFAULT_OG_IMAGE = "/og-image.jpg";
+export const SECTION_OG_IMAGES: Record<string, string> = {
+  stories: "/og-stories.jpg",
+  poetry: "/og-poetry.jpg",
+  journal: "/og-journal.jpg",
+  articles: "/og-articles.jpg",
+};
+
 export function pageHead(opts: {
   origin: string;
   path: string;
@@ -25,9 +33,13 @@ export function pageHead(opts: {
   noindex?: boolean;
   meta?: Meta[];
   jsonLd?: object[];
+  image?: string;
+  imageAlt?: string;
 }) {
   const url = abs(opts.origin, opts.path);
   const title = fullTitle(opts.title);
+  const imageUrl = opts.image ? abs(opts.origin, opts.image) : "";
+  const hasImage = /^https?:\/\//.test(imageUrl);
   return {
     meta: [
       { title },
@@ -36,6 +48,13 @@ export function pageHead(opts: {
       { property: "og:description", content: opts.description },
       { property: "og:type", content: opts.type ?? "website" },
       { property: "og:url", content: url },
+      ...(hasImage
+        ? [
+            { property: "og:image", content: imageUrl },
+            { property: "og:image:alt", content: opts.imageAlt ?? title },
+            { name: "twitter:image", content: imageUrl },
+          ]
+        : []),
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: opts.description },
       ...(opts.noindex ? [{ name: "robots", content: "noindex, follow" }] : []),
@@ -59,7 +78,7 @@ export function organizationLd(o: string) {
     name: SITE.name,
     alternateName: SITE.alternateName,
     url: abs(o, "/"),
-    logo: { "@type": "ImageObject", url: abs(o, "/logo.svg"), width: 600, height: 160 },
+    logo: { "@type": "ImageObject", url: abs(o, "/logo.svg"), width: 900, height: 420 },
     slogan: SITE.tagline,
     description: SITE.description,
     email: SITE.email,
@@ -85,6 +104,7 @@ export function websiteLd(o: string) {
     alternateName: SITE.alternateName,
     description: SITE.description,
     inLanguage: SITE.language,
+    logo: { "@type": "ImageObject", url: abs(o, "/logo.svg"), width: 900, height: 420 },
     publisher: { "@id": orgId(o) },
     potentialAction: {
       "@type": "SearchAction",
@@ -136,18 +156,16 @@ export function newsArticleLd(o: string, post: Post) {
     copyrightHolder: { "@id": orgId(o) },
     copyrightYear: new Date(post.publishedAt).getUTCFullYear(),
     isPartOf: { "@id": siteId(o) },
-    ...(post.image
-      ? {
-          image: [
-            {
-              "@type": "ImageObject",
-              url: abs(o, post.image.src),
-              caption: post.image.caption ?? post.image.alt,
-            },
-          ],
-          thumbnailUrl: abs(o, post.image.src),
-        }
-      : {}),
+    image: post.image
+      ? [
+          {
+            "@type": "ImageObject",
+            url: abs(o, post.image.src),
+            caption: post.image.caption ?? post.image.alt,
+          },
+        ]
+      : [{ "@type": "ImageObject", url: abs(o, DEFAULT_OG_IMAGE), caption: post.title }],
+    thumbnailUrl: post.image ? abs(o, post.image.src) : abs(o, DEFAULT_OG_IMAGE),
   };
 }
 

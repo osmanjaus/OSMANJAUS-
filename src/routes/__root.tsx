@@ -15,7 +15,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { getRequestOrigin } from "@/lib/origin.functions";
 import { GOOGLE_SITE_VERIFICATION, SITE, SITE_URL } from "@/lib/site";
-import { organizationLd, websiteLd } from "@/lib/seo";
+import { abs, DEFAULT_OG_IMAGE, organizationLd, websiteLd } from "@/lib/seo";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { themeBootScript } from "@/components/site/ThemeToggle";
@@ -86,7 +86,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         { property: "og:site_name", content: SITE.name },
         { property: "og:locale", content: SITE.locale },
         { property: "og:type", content: "website" },
+        { property: "og:image", content: abs(o, DEFAULT_OG_IMAGE) },
+        { property: "og:image:alt", content: `${SITE.name} — ${SITE.tagline}` },
         { name: "twitter:card", content: "summary_large_image" },
+        { name: "twitter:image", content: abs(o, DEFAULT_OG_IMAGE) },
         { name: "twitter:site", content: SITE.twitter },
         // Google Search Console ownership verification (URL-prefix property).
         // Emitted only when VITE_GOOGLE_SITE_VERIFICATION is set in Vercel.
