@@ -343,5 +343,71 @@ export const seedPostRows: PostRow[] = [
     "published_at": "2026-10-30T09:15:00+05:00",
     "updated_at": "2026-10-30T09:15:00+05:00",
     "image_caption": ""
+  },
+  {
+    "slug": "john-elia",
+    "section": "poetry",
+    "category": "quiet",
+    "title": "John Elia (Jaun Elia) — Poetry, Life and Famous Couplets",
+    "dek": "The restless voice of modern Urdu poetry.",
+    "description": "Jaun Elia (1931–2002): life, Shayad, and his most famous couplets in Roman Urdu with translation. A tribute to Urdu's rebellious, philosophical poet.",
+    "body": "Jaun Elia (1931–2002) remains one of the most loved and argued-over voices in modern Urdu poetry. Born Syed Jaun Asghar in Amroha and raised under his father Shafiq Hasan Elia, he mastered Urdu, Persian and Arabic, migrated to Karachi in 1957, and spent his life between dictionaries, journals and the restless company of literary Karachi. His first collection, *Shayad* (*Maybe*), appeared only in 1991, when he was already sixty — yet its lines had been memorised in tea houses and mushairas for decades. Later volumes such as *Yaani*, *Gumaan* and *Lekin* were published after his death.\n\n## Why readers return to him\n\nElia writes as if he is thinking aloud at 3 a.m. — philosophy, faith, loneliness and rebellion share the same couplet. He refuses consolation, refuses small talk, and refuses to pretend that suffering needs a prettier name. That honesty is why a new generation keeps discovering him on recordings, in books and in the margins of their own notebooks.\n\n## Famous couplets\n\n:::verse\nMain bhi bahut ajeeb hoon itna ajeeb hoon ki bas,\nkhud ko tabah kar liya aur malal bhi nahin.\n:::\n\n:::verse\nAaj ik aur baras beet gaya us ke baghair,\njis ke hote hue hote thay zamane mere.\n:::\n\n> I am also very strange — so strange, in fact, that I ruined myself, and I do not even regret it.\n\n## Where to begin\n\nStart with *Shayad*, then listen to his mushaira recitations. Read slowly: Elia rewards those who sit with a single sher until its second meaning arrives. And if his defiance unsettles you a little, that is not a flaw in the poem. That is the poem working.",
+    "keywords": [
+      "John Elia poetry",
+      "Jaun Elia shayari",
+      "Jaun Elia couplets",
+      "Urdu poetry",
+      "Shayad Jaun Elia"
+    ],
+    "image_url": "",
+    "image_alt": "",
+    "featured": false,
+    "published_at": "2026-12-27T09:00:00+05:00",
+    "updated_at": "2026-12-27T09:00:00+05:00",
+    "image_caption": ""
+  },
+  {
+    "slug": "allama-iqbal",
+    "section": "poetry",
+    "category": "dreamers",
+    "title": "Allama Iqbal — Poetry, Life and Famous Poems",
+    "dek": "Khudi, courage and beloved verses for every reader.",
+    "description": "Allama Muhammad Iqbal (1877–1938): life, khudi, and famous public-domain poems including Sare Jahan Se Achha and Lab Pe Aati Hai Dua with translation.",
+    "body": "Muhammad Iqbal (1877–1938) — philosopher, poet and thinker — wrote in Urdu and Persian with a rare double gift: the music of a lyric poet and the architecture of a philosopher. Born in Sialkot, educated in Lahore, Cambridge and Munich, he became the voice that taught a colonised generation to think of itself with dignity. His Urdu collections include *Bang-e-Dara*, *Bal-e-Jibril* and *Zarb-e-Kalim*; his Persian works include *Asrar-e-Khudi* and *Payam-e-Mashriq*. Because he died in 1938, his poetry is in the public domain and can be read, shared and recited freely.\n\n## Two beloved poems\n\n### Sare Jahan Se Achha (1904)\n\n:::verse\nSare jahan se achha, Hindustan hamara;\nHum bulbulein hain is ki, ye gulsitan hamara.\nGhurbat mein hon agar hum, rehta hai dil Watan mein;\nSamjho wahin hamein bhi, dil ho jahan hamara.\n:::\n\n> Better than the whole world is our Hindustan; we are its nightingales, and it is our garden.\n\n### Lab Pe Aati Hai Dua (Prayer, for children)\n\n:::verse\nLab pe aati hai dua ban ke tamanna meri;\nZindagi shama ki surat ho Khudaya meri.\nDoor duniya ka mere dam se andhera ho jaye;\nHar jagah mere chamakne se ujala ho jaye.\n:::\n\n> My prayer rises to my lips as a wish: may my life become a candle, O God; may its light drive darkness from the world, wherever I shine.\n\n## His central idea\n\nIqbal called the awakened self *khudi* — selfhood with spine, faith and purpose. Not arrogance, and not withdrawal, but a person who stands upright before God and society alike. Read him for courage as much as for beauty: few poets leave you feeling more capable of beginning again.",
+    "keywords": [
+      "Allama Iqbal poetry",
+      "Iqbal poems",
+      "Sare Jahan Se Achha",
+      "Lab Pe Aati Hai Dua",
+      "khudi Iqbal"
+    ],
+    "image_url": "",
+    "image_alt": "",
+    "featured": false,
+    "published_at": "2026-12-27T09:05:00+05:00",
+    "updated_at": "2026-12-27T09:05:00+05:00",
+    "image_caption": ""
+  },
+  {
+    "slug": "parveen-shakir",
+    "section": "poetry",
+    "category": "love",
+    "title": "Parveen Shakir — Poetry, Life and Famous Couplets",
+    "dek": "Khushbu: the fragrance that changed the ghazal.",
+    "description": "Parveen Shakir (1952–1994): life, Khushbu, and her most famous couplets in Roman Urdu with translation. The beloved voice of modern Urdu ghazal.",
+    "body": "Parveen Shakir (1952–1994) changed what an Urdu ghazal could sound like when a woman spoke in her own voice. Born in Karachi, educated at the University of Karachi with a doctorate in literature and further study at Harvard, she worked as a teacher and a civil servant while writing poetry that was intimate, modern and quietly fearless. Her first collection, *Khushbu* (*Fragrance*, 1976), won the Adamjee Literary Award and made her famous at twenty-four. She later published *Sad-barg*, *Khud Kalami*, *Inkar* and *Mah-e-Tamam*, and received the Pride of Performance award in 1990. She died in a road accident in Islamabad on 26 December 1994, aged forty-two. A road in F-7, Islamabad now bears her name.\n\n## Her voice\n\nShakir kept the classical ghazal's discipline — radif, qafia, metaphor — and filled it with a modern woman's weather: love and distrust, loneliness, longing, work, the city, and the small humiliations and triumphs of being seen truly. Her free verse (*azad nazm*) is bolder still, turning to labour, inequality and hypocrisy without looking away.\n\n## Famous couplets\n\n:::verse\nWoh to khushbu hai, hawaon mein bikhar jaye ga;\nMasla phool ka hai, phool kidhar jaye ga.\n:::\n\n> He is fragrance — he will scatter on the winds. The trouble is with the flower: where will the flower go?\n\n:::verse\nJagnoo ko din ke waqt parakhne ki zid karen,\nBachche hamare ahd ke chaalak ho gaye.\n:::\n\n> They insist on testing the firefly in daylight — the children of our age have grown shrewd.\n\n## Where to begin\n\nBegin with *Khushbu*, then read *Sad-barg* and *Khud Kalami*. Notice how she trusts a single image — fragrance, cloud, rain, moon, butterfly — to carry a whole emotional world. She proves that tenderness and strength can share one line, and that is why her readers, especially young women writers, still treat her as a door left open.",
+    "keywords": [
+      "Parveen Shakir poetry",
+      "Parveen Shakir shayari",
+      "Khushbu Parveen Shakir",
+      "Urdu ghazal",
+      "Parveen Shakir couplets"
+    ],
+    "image_url": "",
+    "image_alt": "",
+    "featured": false,
+    "published_at": "2026-12-27T09:10:00+05:00",
+    "updated_at": "2026-12-27T09:10:00+05:00",
+    "image_caption": ""
   }
 ];

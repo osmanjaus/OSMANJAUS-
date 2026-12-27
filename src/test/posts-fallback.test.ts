@@ -11,24 +11,30 @@ afterEach(() => {
 });
 
 describe("bundled published content", () => {
-  it("contains the 16 published pieces across all four sections", () => {
+  it("contains the 19 published pieces across all four sections", () => {
     const posts = seedPostRows.map(rowToPost).filter((post) => post !== null);
-    expect(posts).toHaveLength(16);
+    expect(posts).toHaveLength(19);
     expect(new Set(posts.map((post) => post.section))).toEqual(new Set(["stories", "poetry", "journal", "articles"]));
+    // Poet tribute pages (Elia, Iqbal, Shakir) are text-first and intentionally imageless.
+    expect(posts.filter((post) => post.section === "poetry").map((post) => post.slug)).toEqual(
+      expect.arrayContaining(["john-elia", "allama-iqbal", "parveen-shakir"]),
+    );
   });
 
-  it("resolves all seeded cover images to bundled public files", () => {
+  it("resolves every seeded cover image to a bundled public file", () => {
     const posts = seedPostRows.map(rowToPost).filter((post) => post !== null);
-    expect(posts.every((post) => post.image?.src.startsWith("/article-pictures/") === true)).toBe(true);
+    const withImages = posts.filter((post) => post.image);
+    expect(withImages.length).toBeGreaterThan(0);
+    expect(withImages.every((post) => post.image?.src.startsWith("/article-pictures/") === true)).toBe(true);
     expect(
-      posts.every((post) => post.image && existsSync(resolve(process.cwd(), "public", post.image.src.slice(1)))),
+      withImages.every((post) => post.image && existsSync(resolve(process.cwd(), "public", post.image.src.slice(1)))),
     ).toBe(true);
   });
 
   it("serves the bundled snapshot when Supabase credentials are missing", async () => {
     vi.stubEnv("SUPABASE_URL", "");
     vi.stubEnv("SUPABASE_PUBLISHABLE_KEY", "");
-    await expect(fetchPublishedPosts()).resolves.toHaveLength(16);
+    await expect(fetchPublishedPosts()).resolves.toHaveLength(19);
   });
 
   it("keeps optional browser auth disabled when its public credentials are missing", () => {
